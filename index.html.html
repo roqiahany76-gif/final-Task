@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <script src="render.js"></script><!-- defines canvas, ctx, draw() -->
+  <script src="input.js"></script><!-- attaches keyboard + touch listeners -->
+  <script src="game.js"></script> <!-- state, loop, boot -->
+  **رقية هانى حسنى محمود **
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقرير البحث العلمي</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 40px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        .container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2980b9;
+            margin-top: 25px;
+        }
+        h3 {
+            color: #16a085;
+        }
+        .student-info {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- 2. عنوان البحث وبيانات الطالب -->
+        <h1>عنوان التقرير: دراسة تطبيقات الذكاء الاصطناعي في التعليم</h1>
+        
+        <div class="student-info">
+            <p><strong>اسم الطالبة:</strong> رقية هانى حسنى محمود</p>
+            <p><strong ></strong>
+    2502579 _الرقم الجامعي  :</strong> الفرقة الثانية - سكشن 60</p>
+        </div>
+
+        <!-- 3. تقسيم المحتوى باستخدام العناوين الفرعية -->
+        <h2>1. المقدمة</h2>
+        <p>يُعد الذكاء الاصطناعي أحد أهم التقنيات الحديثة التي تُحدث ثورة حقيقية في قطاع التعليم، حيث يسهم في تحسين تجربة التعلم وتخصيصها لتناسب احتياجات كل طالب على حدة.</p>
+
+        <h2>2. الجوانب الأساسية</h2>
+        
+        <h3>أهمية التقنية</h3>
+        <p>تساعد الأدوات الذكية المعلمين في أتمتة المهام الروتينية وتقديم تحليلات دقيقة عن أداء الطلاب.</p>
+
+        <h3>تطبيقات عملية</h3>
+        <p>من أبرز التطبيقات منصات التعلم التكيفي والمساعدات الافتراضية المخصصة لإرشاد الطلاب على مدار ``
+}
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق عملي - تصميم متجاوب مع الوضع الليلي</title>
+    
+    <!-- استدعاء خط Tajawal من Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* إعدادات المتغيرات اللونية لسهولة التعديل والتبديل بين الأوضاع */
+        :root {
+            --bg-color: #f4f7f9;
+            --card-bg: #ffffff;
+            --text-main: #2c3e50;
+            --text-muted: #5a6a7e;
+            --primary-color: #2563eb;
+            --primary-hover: #1d4ed8;
+            --secondary-color: #475569;
+            --border-color: #e2e8f0;
+            --header-bg: linear-gradient(135deg, #1e3a8a, #2563eb);
+        }
+
+        /* ألوان الوضع الليلي (تُفعّل عبر JavaScript) */
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #cbd5e1;
+            --border-color: #334155;
+            --header-bg: linear-gradient(135deg, #090d16, #1e293b);
+        }
+
+        /* إعادة ضبط الهوامش الافتراضية وتنسيق الخط الأساسي */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.7;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        /* تنسيق الترويسة */
+        .main-header {
+            background: var(--header-bg);
+            color: #ffffff;
+            text-align: center;
+            padding: 3rem 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .main-header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .main-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* حاوية المحتوى الرئيسية */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* تنسيق البطاقات والأقسام */
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+            transition: background-color 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card h2 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        /* تنسيق الأزرار */
+        .button-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .btn {
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1rem;
+            font-weight: 500;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary-color);
+            color: #ffffff;
+        }
+
+        .btn-secondary:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-color);
+            color: #ffffff;
+        }
+
+        /* صندوق رسالة الترحيب */
+        .message-box {
+            margin-top: 1.5rem;
+            padding: 1rem 1.5rem;
+            background-color: #dbeafe;
+            color: #1e40af;
+            border-right: 5px solid #2563eb;
+            border-radius: 6px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            animation: fadeIn 0.4s ease;
+        }
+
+        /* فئة مساعدة للإخفاء */
+        .hidden {
+            display: none;
+        }
+
+        /* تنسيق الجداول */
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: right;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: rgba(37, 99, 235, 0.08);
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .badge {
+            background-color: #dcfce7;
+            color: #166534;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        /* التذييل */
+        .main-footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* حركة ظهور ناعمة */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الترويسة -->
+    <header class="main-header">
+        <h1>مرحباً بك في صفحتي التفاعلية</h1>
+        <p>نموذج عملي لتطبيق تنسيقات CSS المتجاوبة مع دعم الوضع الليلي</p>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="container">
+        
+        <!-- البطاقة الأولى: الأزرار والتفاعل -->
+        <section class="card">
+            <h2>التحكم والتفاعل</h2>
+            <p>استخدم الأزرار أدناه لتجربة تغيير مظهر الصفحة وإظهار أو إخفاء رسالة الترحيب التفاعلية.</p>
+            
+            <div class="button-group">
+                <button id="welcomeBtn" class="btn btn-primary">إظهار / إخفاء الرسالة</button>
+                <button id="darkModeBtn" class="btn btn-secondary">تبديل الوضع الليلي 🌙</button>
+                <button id="resetBtn" class="btn btn-outline">إعادة ضبط</button>
+            </div>
+
+            <!-- صندوق الرسالة المخفي افتراضياً -->
+            <div id="messageBox" class="message-box hidden">
+                أهلاً وسهلاً بك! تم تفعيل التفاعل بنجاح باستخدام JavaScript.
+            </div>
+        </section>
+
+        <!-- البطاقة الثانية: الجدول -->
+        <section class="card">
+            <h2>بيانات الطلاب المسجلين</h2>
+            <p>جدول متجاوب لعرض البيانات الأساسية وحالة التسجيل بشكل منظم.</p>
+            
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>الرقم</th>
+                            <th>اسم الطالب</th>
+                            <th>التخصص / الفرقة</th>
+                            <th>الحالة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>101</td>
+                            <td>رقية هاني حسني</td>
+                            <td>علوم الحاسب - الفرقة الثانية</td>
+                            <td><span class="badge">مفعل</span></td>
+                        </tr>
+                        
+                            
+                     
+                    
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- التذييل -->
+    <footer class="main-footer">
+        <p> رقية هانى حسنى جميع الحقوق محفوظة </p>
+    </footer>
+
+    <!-- كود JavaScript لتشغيل الأزرار -->
+    <script>
+        const welcomeBtn = document.getElementById('welcomeBtn');
+        const darkModeBtn = document.getElementById('darkModeBtn');
+        const resetBtn = document.getElementById('resetBtn');
+        const messageBox = document.getElementById('messageBox');
+
+        // إظهار أو إخفاء رسالة الترحيب
+        welcomeBtn.addEventListener('click', () => {
+            messageBox.classList.toggle('hidden');
+        });
+
+        // تفعيل أو إلغاء الوضع الليلي
+        darkModeBtn.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            
+            // تغيير نص الزر حسب الوضع الحالي
+            if (document.body.classList.contains('dark-mode')) {
+                darkModeBtn.textContent = 'تفعيل الوضع النهاري ☀️';
+            } else {
+                darkModeBtn.textContent = 'تبديل الوضع الليلي 🌙';
+            }
+        });
+
+        // إعادة ضبط الصفحة للوضع الافتراضي
+        resetBtn.addEventListener('click', () => {
+            document.body.classList.remove('dark-mode');
+            messageBox.classList.add('hidden');
+            darkModeBtn.textContent = 'تبديل الوضع الليلي 🌙';
+        });
+    </script>
+
+</body>
+</html>
+
+</body>
+</html>/د
